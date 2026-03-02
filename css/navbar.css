@@ -1,0 +1,289 @@
+.navbar {
+  display: flex;
+  position: fixed;
+  width: 100%;
+  height: 60px;
+  align-items: center;
+  padding: 4px 8px;
+  font-size: 13px;
+  background-color: #fff;
+  z-index: 30;
+}
+
+.mobile-logo{
+  width: 377.02px;
+  height: 39ox;
+}
+
+.logo-mobile{
+  display: none;
+ position: absolute;
+  bottom:   70px;
+  
+}
+.value-wrapper {
+  flex: 1;
+  position: relative;
+  display: inline-block;
+}
+
+.drop-menu {
+  width: 79px;
+  height: 36px;
+  padding: 4px 6px;
+  display: none;
+  position: absolute;
+  background-color: #fff;
+  z-index: 4;
+}
+
+.value-selected {
+  padding: 4px 6px;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.value-wrapper:hover .value-selected {
+  color: #ccc;
+}
+
+.value-wrapper:hover .drop-menu {
+  display: block;
+  cursor: pointer;
+}
+
+.angle-small-down {
+  position: absolute;
+  padding: 6px 0px 2px 4px;
+}
+
+.mainnav {
+  display: flex;
+  flex: 2;
+  justify-content: center;
+  align-items: center;
+  gap: 48px;
+  cursor: pointer;
+}
+
+
+.editorial-wrapper {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.editorial-menu {
+  width: 100%;
+  height: 100vh;
+  padding: 4px 6px;
+  top: 100%;
+  left: 0;
+  right: 0;
+  position: absolute;
+  display: none;
+}
+
+.editorial-menu p {
+  display: block;
+  gap: 48px;
+  transition: all 0.25s ease;
+  letter-spacing: 1px;
+}
+
+.editorial-content {
+  margin: 0 auto;
+  padding-left: 1.2rem;
+  text-align: left;
+  color: #fff;
+}
+
+.signin {
+  display: flex;
+  flex: 1;
+  justify-content: flex-end;
+  padding-right: 3px;
+  cursor: pointer;
+}
+
+.bag-shopping{
+  padding-left: 5px;
+}
+.signin:hover {
+  color: #ccc;
+}
+
+@media (min-width: 770px) {
+  .mainnav {
+    gap: 38px;
+  }
+
+  .navbar {
+    padding: 0px 0px;
+  }
+
+  .editorial-wrapper:hover .editorial-menu,
+  .editorial-menu:hover, .editorial-content {
+    display: block;
+    color: #fff;
+  }
+
+  .navbar:has(.editorial-wrapper:hover) {
+    background-color: #000;
+  }
+
+  .mainnav p:hover {
+    font-size: 18px;
+    font-weight: 700;
+  }
+
+  .editorial-menu p:hover {
+    font-size: 18px;
+    transition: all 0.25s ease;
+    letter-spacing: 1px;
+  }
+
+  .editorial-wrapper:hover>p {
+    font-size: 18px;
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+
+  .editorial-menu {
+    position: absolute;
+    top: 100%;
+    left: 25%;
+    right: 0;
+    width: 100vw;
+    transform: translateX(-50%);
+    background-color: #000;
+    z-index: 10;
+  }
+
+  .editorial-content {
+    position: static;
+    top: 0;
+    padding-left: 7rem ;
+    width: 160px;
+    text-align: left;
+    color: #fff;
+  }
+
+  .editorial-content p {
+    margin: 10px 0px;
+    letter-spacing: 1px;
+  }
+
+  .mobile-only {
+    display: none;
+  }
+}
+
+.menu-toggle {
+  display: none;
+  flex: 2;
+}
+
+.arrow-icon {
+  display: none;
+}
+
+@media (max-width: 768px) {
+
+  .mainnav {
+    position: fixed;
+    top: 60px;
+    left: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 28px;
+    display: none;
+  }
+
+  .mainnav.active {
+    display: flex;
+    height: 100vh;
+    top: 60px;
+    z-index: 10;
+    background-color: #fff;
+  }
+
+  .menu-toggle {
+    display: block;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .menu-item {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding-left: 25%;
+  }
+
+  .logo-mobile {
+    display: block;
+  }
+  .arrow-icon {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+  }
+
+  .navbar {
+    padding: 2px 0px;
+  }
+
+
+  .editorial-content {
+    color: #000;
+    text-align: center;
+    margin-left: 0;
+    padding-left: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    margin-top: 28px;
+  }
+
+  .editorial-menu {
+    height: auto;
+    width: 100%;
+    position: static;
+    max-height: 0;
+    overflow: hidden;
+    display: block;
+    padding: 0px;
+    transition: none;
+    letter-spacing: o;
+  }
+
+  .editorial-content p {
+    margin: 0;
+    padding-left: 0;
+  }
+
+  .editorial-menu.active {
+    display: flex;
+    max-height: 350px;
+  }
+
+  .editorial-menu.active p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .mobile-only {
+    display: block;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+}

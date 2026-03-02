@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <!-- css -->
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/banner.css">
+  <link rel="stylesheet" href="css/media-items.css">
+  <link rel="stylesheet" href="css/faq.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="css/footer.css">
+
+  <!-- font -->
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+  <div id="navbar"></div>
+
+  <h1 class="logo">PLAIMANAS</h1>
+  <hero-banner type="video" src="assets/mockup_video576.mp4" title=""></hero-banner>
+
+  <div class="newimg-wrapper scroll-section">
+    <div class="sticky-image">
+      <media-item type="image" class="newimg" src="assets/Rectangle 1-2.jpg"></media-item>
+      <p class="stick-title">NEW</p>
+    </div>
+  </div>
+  <div class="description">
+    <b>Sed egestas, nibh a condimentum imperdiet</b>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare, nisl non rhoncus commodo, turpis<br> elit
+      ultricies justo, vitae molestie quam justo ut lacus. Proin vitae</p>
+  </div>
+
+  <div class="bestseller-wrapper scroll-section">
+    <div class="sticky-image">
+      <media-item type="video" class="bestseller" src="assets/DTS_THE_LEADER_Joey_Bania_Clips_ID10.mp4"></media-item>
+      <p class="stick-title">BESTSELLER</p>
+    </div>
+    <div class="description">
+      <b>Sed egestas, nibh a condimentum imperdiet</b>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare, nisl non rhoncus commodo, turpis<br> elit
+        ultricies justo, vitae molestie quam justo ut lacus. Proin vitae</p>
+    </div>
+  </div>
+
+  <div class="collection-section">
+    <div class="image-wrapper">
+      <img src="assets/Property 1=Frame 13.jpg" class="img img1">
+      <img src="assets/Property 1=Frame 14.jpg" class="img img2">
+    </div>
+  </div>
+
+  <div class="collection02">
+    <div class="collection-section" style="margin: 0;">
+      <div class="image-wrapper">
+        <img src="assets/Property 1=Component 12.jpg" class=" collection022 img1">
+        <img src="assets/Property 1=Component 13.jpg" class="collection022 img2">
+      </div>
+    </div>
+    <media-item type="image" class="collection022" src="assets/Component 15.jpg"></media-item>
+  </div>
+
+  <div class="scrolling">
+    <div class="scrolling-track">
+      <media-item type="image" class="scrollingtext" src="assets/Property 1=Frame 13.svg"></media-item>
+      <media-item type="image" class="scrollingtext" src="assets/Property 1=Frame 14.svg"></media-item>
+
+      <media-item type="image" class="scrollingtext" src="assets/Property 1=Frame 13.svg"></media-item>
+      <media-item type="image" class="scrollingtext" src="assets/Property 1=Frame 14.svg"></media-item>
+    </div>
+  </div>
+
+  <div class="componentA">
+    <div class="component17">
+      <b>Worldwide shipping</b>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare, nisl non rhoncus commodo, turpis elit
+        ultricies justo, vitae molestie quam justo ut lacus. Proin vitae</p>
+    </div>
+    <div class="component18">
+      <b>customer service</b>
+      <p><span class="underline">Lorem ipsum dolor sit amet,</span> consectetur adipiscing elit. Nam ornare, nisl non
+        rhoncus commodo, turpis elit ultricies justo, vitae molestie quam justo ut lacus. Proin vitae</p>
+    </div>
+    <div class="component19">
+      <b>secure payment</b>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare, nisl non rhoncus commodo, turpis elit
+        ultricies justo, vitae molestie quam justo ut lacus. Proin vitae</p>
+    </div>
+  </div>
+
+  <faq-section></faq-section>
+  <contact-section></contact-section>
+
+  <a href="index.html" class="home-link">
+    Homepage
+  </a>
+  <footer-section></footer-section>
+
+  <script src="component/navbar.js"></script>
+  <script src="component/contactSection.js"></script>
+  <script src="component/faqsection.js"></script>
+  <script src="component/banner.js"></script>
+  <script src="component/media-items.js"></script>
+  <script src="colection.js"></script>
+  <script src="component/footer.js"></script>
+  <script src="sticky.js"></script>
+  <script>
+    const container = document.getElementById("navbar");
+    container.appendChild(Navbar());
+  </script>
+
+</body>
+
+</html>
